@@ -1,0 +1,247 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+@import "tailwindcss";
+
+/*
+  Type scale (English UI): overline 11px, body 14px, compact 12px,
+  title ~20–24px, display 32px+. Vertical rhythm: multiples of 4px.
+*/
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-brand-black: #0a0a0a;
+  --color-brand-white: #fafafa;
+  --color-brand-ivory: #f5f0eb;
+  --color-brand-gold: #c9a96e;
+  --color-brand-gold-light: #dfc9a0;
+  --color-brand-charcoal: #1a1a1a;
+  --color-brand-gray: #8a8a8a;
+  --color-brand-gray-light: #b0b0b0;
+  --color-brand-border: #2a2a2a;
+  --color-brand-surface: #111111;
+  --color-brand-danger: #dc2626;
+  --color-brand-success: #16a34a;
+
+  --color-production-action: #22c55e;
+  --color-production-pulse: #4ade80;
+
+  --color-status-created: #a3a3a3;
+  --color-status-accepted: #3b82f6;
+  --color-status-queued: #f59e0b;
+  --color-status-production: #c9a96e;
+  --color-status-ready: #16a34a;
+  --color-status-cancelled: #78716c;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 500ms;
+  --duration-hero: 650ms;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    /* Prevent automatic text inflation on orientation / system font changes */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    /* Reduces double-tap zoom delay; pairs with viewport user-scalable=no if set */
+    touch-action: manipulation;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-black);
+    color: var(--color-brand-white);
+    min-height: 100dvh;
+    /* Avoid horizontal overflow from 100vw / fixed elements on mobile */
+    overflow-x: hidden;
+  }
+
+  #root {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  :focus-visible {
+    outline: 2px solid color-mix(in srgb, var(--color-brand-gold) 60%, transparent);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn var(--duration-normal) var(--ease-out-expo) both;
+  }
+
+  .animate-fade-in-slow {
+    animation: fadeInSlow var(--duration-hero) var(--ease-out-expo) both;
+  }
+
+  .animate-slide-up {
+    animation: slideUp var(--duration-slow) var(--ease-out-expo) both;
+  }
+
+  .animate-slide-up-sm {
+    animation: slideUpSm var(--duration-normal) var(--ease-out-expo) both;
+  }
+
+  .animate-modal-backdrop {
+    animation: modalBackdropIn var(--duration-fast) var(--ease-out-expo) both;
+  }
+
+  .animate-modal-panel {
+    animation: modalPanelIn var(--duration-normal) var(--ease-out-expo) both;
+  }
+
+  .animate-drawer-up {
+    animation: drawerUp var(--duration-slow) var(--ease-out-expo) both;
+  }
+
+  .animate-cta-slide-up {
+    animation: ctaSlideUp var(--duration-slow) var(--ease-out-expo) both;
+  }
+
+  .animate-image-reveal {
+    animation: imageReveal var(--duration-slow) var(--ease-out-expo) both;
+  }
+
+  /**
+   * Stagger: children need compositor-friendly animation.
+   * Caps at 8 steps; deeper items reuse delay of 8th.
+   */
+  .stagger-fade-in-up > * {
+    animation: slideUpSm var(--duration-normal) var(--ease-out-expo) both;
+  }
+  .stagger-fade-in-up > *:nth-child(1) { animation-delay: 0ms; }
+  .stagger-fade-in-up > *:nth-child(2) { animation-delay: 70ms; }
+  .stagger-fade-in-up > *:nth-child(3) { animation-delay: 140ms; }
+  .stagger-fade-in-up > *:nth-child(4) { animation-delay: 210ms; }
+  .stagger-fade-in-up > *:nth-child(5) { animation-delay: 280ms; }
+  .stagger-fade-in-up > *:nth-child(6) { animation-delay: 350ms; }
+  .stagger-fade-in-up > *:nth-child(7) { animation-delay: 420ms; }
+  .stagger-fade-in-up > *:nth-child(n + 8) { animation-delay: 490ms; }
+
+  .skeleton-shimmer {
+    background: linear-gradient(
+      100deg,
+      var(--color-brand-surface) 40%,
+      color-mix(in srgb, var(--color-brand-charcoal) 70%, var(--color-brand-surface)) 50%,
+      var(--color-brand-surface) 60%
+    );
+    background-size: 200% 100%;
+    animation: skeletonShimmer 1.15s ease-in-out infinite;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInSlow {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUpSm {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes modalBackdropIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalPanelIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes drawerUp {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ctaSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes imageReveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes skeletonShimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+/* View Transitions API: opt-in via document.startViewTransition in router */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--duration-slow);
+  animation-timing-function: var(--ease-out-expo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-fade-in-slow,
+  .animate-slide-up,
+  .animate-slide-up-sm,
+  .animate-modal-backdrop,
+  .animate-modal-panel,
+  .animate-drawer-up,
+  .animate-cta-slide-up,
+  .animate-image-reveal,
+  .animate-pulse {
+    animation: none !important;
+  }
+
+  .stagger-fade-in-up > * {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+
+  .skeleton-shimmer {
+    animation: none !important;
+    background: var(--color-brand-surface);
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "common": {
+    "close": "Close",
+    "product": "Product",
+    "client": "Client",
+    "partner": "PARTNER",
+    "demo": "demo",
+    "loading": "Loading"
+  },
+  "lang": {
+    "en": "EN",
+    "kk": "ҚАЗ",
+    "ru": "RU",
+    "label": "Language"
+  },
+  "time": {
+    "justNow": "just now"
+  },
+  "order": {
+    "status": {
+      "created": "Created",
+      "accepted": "Accepted",
+      "queued_for_production": "Queued",
+      "in_production": "In production",
+      "ready": "Ready",
+      "cancelled": "Cancelled"
+    },
+    "action": {
+      "cancel": "Cancel order",
+      "cancelConfirm": "Cancel this order? Garment stock and planned fabric will be restored where applicable.",
+      "franchisee": {
+        "accept": "Accept order",
+        "send_production": "Send to production"
+      },
+      "production": {
+        "start": "Start",
+        "complete": "Mark complete"
+      }
+    }
+  },
+  "operations": {
+    "stockAlerts": {
+      "title": "Low stock alerts",
+      "subtitle": "Triggered when fabric or garment balance crosses below your organization thresholds.",
+      "empty": "No alerts yet.",
+      "noOrg": "No organization assigned.",
+      "typeFabric": "Fabric",
+      "typeProduct": "Garment",
+      "balance": "balance",
+      "threshold": "threshold"
+    },
+    "checkoutRouting": {
+      "title": "Storefront checkout routing",
+      "subtitle": "Optional defaults for which franchisee and production unit receive new client orders. Leave on automatic to pick the least busy franchisee and unit in your organization.",
+      "noOrg": "No organization assigned.",
+      "defaultFranchisee": "Default franchisee",
+      "defaultProductionUnit": "Default production unit",
+      "autoBalance": "Automatic (load balanced)",
+      "save": "Save",
+      "clearDefaults": "Clear defaults",
+      "saved": "Saved.",
+      "cleared": "Defaults cleared; routing is automatic again.",
+      "error": "Could not save settings."
+    }
+  },
+  "client": {
+    "nav": {
+      "home": "Home",
+      "orders": "Orders",
+      "profile": "Profile"
+    },
+    "header": {
+      "back": "Back"
+    },
+    "home": {
+      "heroSeason": "Spring / Summer 2026",
+      "heroTitle": "New Collection",
+      "heroSubtitle": "Tailored elegance meets modern craftsmanship. Each piece is made to order with precision and care.",
+      "heroImageAlt": "AVISHU Collection",
+      "shop": "Shop",
+      "gridSpacious": "Spacious grid",
+      "gridCompact": "Compact grid",
+      "filtersAria": "Catalog filters",
+      "filterAll": "All",
+      "filterNew": "New",
+      "filterPreorder": "Pre-order",
+      "filterInStock": "In stock",
+      "filterOuterwear": "Outerwear",
+      "filterAccessories": "Accessories",
+      "catalog": "Catalog",
+      "emptyCategory": "No products in this category",
+      "emptyCategoryHint": "Try another filter or check back soon.",
+      "showAll": "Show all",
+      "preorderBadge": "Pre-order"
+    },
+    "product": {
+      "preorder": "Pre-order",
+      "inStock": "In stock",
+      "size": "Size",
+      "sizeGroup": "Size",
+      "color": "Color",
+      "colorGroup": "Color",
+      "prevImage": "Previous image",
+      "nextImage": "Next image",
+      "imagesAria": "Product images",
+      "imageN": "Image {{n}}",
+      "viewN": "view {{n}}",
+      "details": "Details",
+      "materials": "Materials & care",
+      "shipping": "Shipping & returns",
+      "materialsBody": "Premium natural fibers and linings selected for drape and longevity. Dry clean only; store on a shaped hanger away from direct sunlight. Each piece is finished by hand in our atelier.",
+      "shippingBody": "Complimentary insured delivery within Kazakhstan for orders over ₸100,000. Pre-order pieces ship when ready — you will receive tracking by email. Bespoke items are final sale; ready-to-wear exchanges within 14 days if unworn with tags.",
+      "materialsBodyShort": "Premium natural fibers and linings selected for drape and longevity. Dry clean only.",
+      "shippingBodyShort": "Complimentary insured delivery within Kazakhstan for qualifying orders. Tracking sent by email when your piece ships.",
+      "orderPlaced": "Order placed",
+      "myOrders": "My orders",
+      "buyNow": "Buy now",
+      "colors": {
+        "ivory": "Ivory",
+        "charcoal": "Charcoal",
+        "camel": "Camel",
+        "black": "Black"
+      },
+      "notFound": "This item is not available in the shop right now.",
+      "backToShop": "Back to shop",
+      "oneSize": "One size",
+      "sizeStockHint": "In stock: {{count}} pc"
+    },
+    "checkout": {
+      "title": "Checkout",
+      "delivery": "Delivery",
+      "deliveryHint": "Demo address — replace with saved addresses from profile in production.",
+      "city": "City",
+      "address": "Address",
+      "cityDemo": "Almaty",
+      "addressDemo": "Abay Ave 150, apt 42",
+      "payment": "Payment",
+      "paymentAria": "Payment method",
+      "payCard": "Card on delivery",
+      "payTransfer": "Bank transfer",
+      "total": "Total",
+      "confirm": "Confirm order",
+      "continueShopping": "Continue shopping"
+    },
+    "orders": {
+      "title": "My orders",
+      "empty": "No orders yet",
+      "emptyHint": "Browse the catalog and choose your first piece.",
+      "viewCatalog": "View catalog"
+    },
+    "tracker": {
+      "placed": "Placed",
+      "atelier": "Atelier",
+      "ready": "Ready",
+      "cancelled": "This order was cancelled."
+    },
+    "profile": {
+      "title": "Profile",
+      "loyaltyTitle": "Loyalty program",
+      "progress": "Progress",
+      "points": "Points",
+      "signOut": "Sign out",
+      "levelBronze": "Bronze",
+      "loyalty": {
+        "badge": "AVISHU Inner Circle",
+        "subtitle": "Earn points on every qualifying purchase and move through tiers for richer member benefits.",
+        "tierRoadmap": "Membership tiers",
+        "currentTier": "Your tier",
+        "pointsBalance": "Points balance",
+        "topTier": "You've reached our highest tier — thank you for being part of AVISHU.",
+        "progressLine": "{{percent}}% toward {{next}} — keep shopping to unlock the next level.",
+        "benefitsTitle": "Member benefits",
+        "benefit1": "Priority support and clearer order updates as you move up.",
+        "benefit2": "Seasonal surprises and birthday recognition for active members.",
+        "benefit3": "Early access to selected drops and invitations to private styling moments.",
+        "howItWorksTitle": "How points work",
+        "howItWorksBody": "When an order reaches Ready, you earn at least 1 point per ₸10,000 of the order total (rounded down). Your tier reflects total points; higher tiers unlock richer perks as the program grows.",
+        "loadingLabel": "Loading loyalty program",
+        "loadError": "Could not load loyalty data",
+        "retry": "Try again",
+        "missingHint": "Your loyalty profile will appear here after your account is fully set up. If you just signed up, try refreshing — otherwise contact support.",
+        "historyTitle": "Recent activity",
+        "historyEmpty": "No points yet — completed orders will appear here.",
+        "eventReasonOrderReady": "Order completed",
+        "tier": {
+          "bronze": "Bronze",
+          "silver": "Silver",
+          "gold": "Gold",
+          "platinum": "Platinum"
+        }
+      }
+    }
+  },
+  "auth": {
+    "tagline": "Fashion franchise platform",
+    "email": "Email",
+    "password": "Password",
+    "emailPlaceholder": "your@email.com",
+    "signIn": "Sign in",
+    "demoAccounts": "Demo accounts",
+    "roleClient": "Client",
+    "rolePartner": "Partner",
+    "roleProduction": "Production",
+    "roleOwner": "Owner",
+    "roleManager": "Manager",
+    "roleWarehouse": "Warehouse",
+    "errors": {
+      "authFailed": "Authentication failed",
+      "profileNotFound": "User profile not found",
+      "loginFailed": "Login failed"
+    }
+  },
+  "franchisee": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "orders": "Orders"
+    },
+    "layout": {
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "signOut": "Sign out"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Real-time franchise overview",
+      "liveMetrics": "Live metrics",
+      "revenueToday": "Revenue today",
+      "ordersToday": "Orders today",
+      "newCount": "{{count}} new",
+      "targets": "Targets",
+      "planCompletion": "Plan completion",
+      "planTarget": "Target: ₸2,500,000",
+      "newClients": "New clients",
+      "thisWeek": "This week",
+      "trendPriorMonth": "+15% vs last month",
+      "trendPriorWeek": "+2 vs prior week",
+      "salesTrend": "Sales trend",
+      "salesTrendHint": "Last 7 days · revenue by day",
+      "pipeline": "Order pipeline",
+      "pipelineHint": "Status mix across all loaded orders",
+      "recentOrders": "Recent orders",
+      "viewAll": "View all",
+      "noOrders": "No orders yet",
+      "revenueTrend": "{{pct}}% vs prior-day avg",
+      "ordersTrend": "{{diff}} vs yesterday"
+    },
+    "orders": {
+      "title": "Orders",
+      "colNew": "New",
+      "colAccepted": "Accepted",
+      "colProduction": "In production",
+      "colReady": "Ready",
+      "colCancelled": "Cancelled",
+      "noNormsConfirm": "No fabric norms are set for this product. Send to production anyway?",
+      "emptyCol": "No orders"
+    }
+  },
+  "owner": {
+    "nav": {
+      "dashboard": "Network",
+      "orders": "All orders",
+      "catalog": "Catalog",
+      "alerts": "Stock alerts",
+      "staff": "Staff",
+      "checkout": "Checkout routing"
+    },
+    "layout": {
+      "signOut": "Sign out",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "dashboard": {
+      "title": "Network overview",
+      "subtitle": "All organizations and orders",
+      "orgs": "Organizations",
+      "ordersTotal": "Orders in view",
+      "slaBreached": "SLA breached (active pipeline)",
+      "readOnly": "Read-only network view",
+      "orgMetrics": "By organization",
+      "colOrganization": "Organization",
+      "colOrders": "Orders",
+      "colActive": "Active",
+      "colSlaRisk": "SLA risk",
+      "viewOrders": "Orders",
+      "unassignedOrg": "Unassigned",
+      "unknownOrg": "Unknown org ({{id}}…)"
+    },
+    "orders": {
+      "title": "All orders",
+      "emptyCol": "No orders",
+      "slaDue": "SLA due",
+      "slaLate": "Late",
+      "colCancelled": "Cancelled",
+      "filterOrg": "Organization",
+      "filterAll": "All organizations",
+      "filteredBy": "Filtered by"
+    },
+    "alerts": {
+      "title": "Network stock alerts",
+      "subtitle": "Low fabric or garment stock across all branches."
+    },
+    "staff": {
+      "title": "Network staff",
+      "subtitle": "Managers, warehouse, production, and franchisees (excludes clients).",
+      "inviteLink": "Invite user",
+      "inviteTitle": "Invite staff",
+      "organization": "Organization",
+      "pickOrganization": "Select organization",
+      "backToList": "Back to staff",
+      "noOrgs": "No organizations found."
+    },
+    "catalog": {
+      "title": "Global catalog",
+      "subtitle": "Create and maintain SKU cards for the whole network.",
+      "addTitle": "New product",
+      "editTitle": "Edit product",
+      "titleField": "Title",
+      "description": "Description",
+      "price": "Price (KZT)",
+      "imageUrl": "Image URL",
+      "sizesField": "Sizes (comma-separated)",
+      "sizesHint": "Leave empty for one-size items (OS). Warehouse records stock per size; must match these codes.",
+      "availability": "Default availability",
+      "inStock": "In stock (RTW)",
+      "preorder": "Pre-order",
+      "active": "Active in catalog",
+      "inactive": "Inactive",
+      "save": "Save",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "deactivate": "Deactivate",
+      "activate": "Activate"
+    }
+  },
+  "manager": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "orders": "Orders",
+      "assortment": "Assortment",
+      "materials": "Fabric norms",
+      "alerts": "Stock alerts",
+      "checkout": "Checkout routing",
+      "staff": "Staff"
+    },
+    "layout": {
+      "signOut": "Sign out",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "dashboard": {
+      "title": "Atelier control",
+      "subtitle": "Your organization",
+      "workload": "Production load (estimate)",
+      "workloadHint": "In-production orders × default norm vs staff daily capacity (80% alert threshold).",
+      "capacitySum": "Daily capacity (min)",
+      "loadEstimate": "Estimated load (min)",
+      "assignments": "Open assignments",
+      "staffLink": "Manage staff"
+    },
+    "materials": {
+      "title": "Fabric norms",
+      "subtitle": "Planned meters per product SKU. Used to auto-deduct stock when production starts.",
+      "sectionNorms": "Norms per product",
+      "needFabricsAndProducts": "Add fabrics on the warehouse screen and ensure products exist in the catalog.",
+      "noOrg": "No organization assigned.",
+      "batchHint": "Pick one product, then add one or more fabrics with planned meters and save in one step.",
+      "materialsForProduct": "Materials for this product",
+      "addMaterialRow": "+ Add another fabric",
+      "removeRow": "Remove",
+      "saveAllMaterials": "Save all materials",
+      "alreadyLinked": "already set",
+      "batchNothingToSave": "Add at least one new fabric with a positive meter value (skip ones already linked).",
+      "batchSaveError": "Could not save. Check for duplicates or try again."
+    },
+    "staff": {
+      "title": "Staff",
+      "invite": "Invite user",
+      "email": "Email",
+      "fullName": "Full name",
+      "role": "Role",
+      "password": "Temp password",
+      "productionUnitId": "Production unit ID",
+      "franchiseIdOptional": "Franchise label (optional)",
+      "franchiseIdPlaceholder": "Branch code or leave empty",
+      "submit": "Create account",
+      "listTitle": "Team members",
+      "success": "User created",
+      "error": "Invite failed",
+      "inactive": "inactive",
+      "deactivate": "Deactivate",
+      "deactivateConfirm": "Deactivate {{name}}? They will no longer be able to sign in."
+    },
+    "orders": {
+      "title": "Orders",
+      "colNew": "New",
+      "colAccepted": "Accepted",
+      "colProduction": "In production",
+      "colReady": "Ready",
+      "colCancelled": "Cancelled",
+      "noNormsConfirm": "No fabric norms are set for this product. Send to production anyway?",
+      "emptyCol": "No orders"
+    },
+    "assortment": {
+      "title": "Branch assortment",
+      "subtitle": "Choose which network SKUs are published for your organization and whether pre-orders are allowed.",
+      "noOrg": "No organization assigned.",
+      "hintPublished": "Published: visible on the client storefront for your branch (subject to stock rules for ready-to-wear).",
+      "hintPreorder": "Pre-order allowed: clients can order preorder-type SKUs when published.",
+      "publishedOn": "Published",
+      "publishedOff": "Not published",
+      "preorderOn": "Preorder OK",
+      "preorderOff": "Preorder off"
+    }
+  },
+  "warehouse": {
+    "nav": {
+      "stock": "Stock",
+      "orders": "Orders",
+      "alerts": "Alerts"
+    },
+    "orders": {
+      "title": "Branch orders",
+      "subtitle": "Read-only list for warehouse context (same data as manager).",
+      "empty": "No orders for your organization.",
+      "noOrg": "No organization assigned."
+    },
+    "layout": {
+      "signOut": "Sign out",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "page": {
+      "title": "Warehouse",
+      "subtitle": "Fabric receipts, garment unit stock, and movement history",
+      "fabricReceiptHint": "Fabric issue to orders is applied automatically from manager-defined norms when an order moves to in production.",
+      "balance": "Balance (m)",
+      "addMovement": "Record movement",
+      "fabric": "Fabric",
+      "delta": "Meters (+ in / − out)",
+      "reason": "Reason",
+      "save": "Save",
+      "receiptTitle": "Fabric receipt",
+      "receiptOnlyPositive": "Enter a positive number of meters (incoming stock only).",
+      "receiptMeters": "Meters received",
+      "consumptionTitle": "Record order consumption",
+      "orderId": "Order ID",
+      "planned": "Planned m",
+      "actual": "Actual m",
+      "variance": "Variance note",
+      "fabricsEmpty": "No fabrics yet",
+      "noOrg": "No organization assigned."
+    },
+    "section": {
+      "fabrics": "Fabrics",
+      "garments": "Finished goods (units)",
+      "norms": "Fabric norms per product"
+    },
+    "fabric": {
+      "newTitle": "New fabric",
+      "editTitle": "Edit fabric",
+      "name": "Name",
+      "color": "Color",
+      "sku": "SKU",
+      "create": "Add fabric",
+      "pick": "Select fabric…",
+      "save": "Save changes"
+    },
+    "garments": {
+      "empty": "No products in global catalog.",
+      "units": "Units",
+      "size": "Size",
+      "movementTitle": "Record garment movement",
+      "product": "Product",
+      "deltaUnits": "Units (+ in / − out)"
+    },
+    "norms": {
+      "product": "Product",
+      "plannedMeters": "Planned meters",
+      "add": "Add norm",
+      "remove": "Remove"
+    },
+    "history": {
+      "fabricTitle": "Recent fabric movements",
+      "garmentTitle": "Recent garment movements"
+    }
+  },
+  "production": {
+    "layout": {
+      "title": "AVISHU PRODUCTION",
+      "exit": "Exit"
+    },
+    "queue": {
+      "boardTitle": "Production board",
+      "boardSubtitle": "Kanban view · swipe columns on tablet",
+      "ordersLoaded": "{{count}} orders loaded",
+      "empty": "No production orders",
+      "colQueue": "Queue",
+      "colProgress": "In progress",
+      "colDone": "Ready",
+      "colEmpty": "Empty",
+      "active": "Active",
+      "completed": "Completed",
+      "fabricVarianceTitle": "Extra fabric use",
+      "fabricVarianceLoading": "Loading fabrics…",
+      "fabricVarianceNoNorms": "No fabric norms for this product. Ask a manager to add norms.",
+      "fabricVarianceFabric": "Fabric",
+      "fabricVarianceNormHint": "norm",
+      "fabricVarianceExtra": "Extra meters",
+      "fabricVarianceReason": "Note (optional)",
+      "fabricVarianceSubmit": "Record extra use",
+      "fabricVarianceSuccess": "Recorded.",
+      "fabricVarianceError": "Could not record. Check order status and norms."
+    }
+  }
+}
