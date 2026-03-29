@@ -11,6 +11,7 @@ const navItems = [
   { to: '/owner/catalog', labelKey: 'owner.nav.catalog', end: false },
   { to: '/owner/alerts', labelKey: 'owner.nav.alerts', end: false },
   { to: '/owner/staff', labelKey: 'owner.nav.staff', end: false },
+  { to: '/owner/activity', labelKey: 'owner.nav.activity', end: false },
 ] as const
 
 function navLinkClass(isActive: boolean, mobile?: boolean) {

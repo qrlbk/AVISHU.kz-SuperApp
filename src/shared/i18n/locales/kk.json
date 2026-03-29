@@ -61,6 +61,35 @@
       "saved": "Сақталды.",
       "cleared": "Тазаланды; қайтадан авто таңдау.",
       "error": "Сақтау сәтсіз."
+    },
+    "activity": {
+      "title": "Қызметкер әрекеттері журналы",
+      "subtitle": "Клиент емес әрекеттер (тапсырыс, қойма, каталог, нормалар, тағайындау). Жазбаларды дерекқор автоматты құрады.",
+      "refresh": "Жаңарту",
+      "empty": "Әзірге жазба жоқ.",
+      "colTime": "Уақыт",
+      "colActor": "Кім",
+      "colAction": "Әрекет",
+      "colOrg": "Ұйым",
+      "colDetails": "Толығырақ",
+      "actions": {
+        "order_status_change": "Тапсырыс күйі өзгерді",
+        "product_create": "Тауар жасалды",
+        "product_update": "Тауар жаңартылды",
+        "fabric_stock_movement": "Мата қозғалысы",
+        "product_stock_movement": "Дайын тауар қозғалысы",
+        "org_listing_create": "Ассортиментке қосылды",
+        "org_listing_update": "Ассортимент жаңартылды",
+        "sewing_norm_create": "Тігін нормасы жасалды",
+        "sewing_norm_update": "Тігін нормасы өзгертілді",
+        "sewing_norm_delete": "Тігін нормасы жойылды",
+        "fabric_norm_create": "Мата нормасы жасалды",
+        "fabric_norm_update": "Мата нормасы өзгертілді",
+        "fabric_norm_delete": "Мата нормасы жойылды",
+        "staff_deactivated": "Қызметкер өшірілді",
+        "org_checkout_defaults": "Checkout әдепкілері өзгертілді",
+        "order_assignment": "Тапсырыс өндіріске тағайындалды"
+      }
     }
   },
   "client": {
@@ -262,7 +291,8 @@
       "catalog": "Каталог",
       "alerts": "Қалдық ескертулері",
       "staff": "Қызметкерлер",
-      "checkout": "Checkout бағыттау"
+      "checkout": "Checkout бағыттау",
+      "activity": "Әрекеттер журналы"
     },
     "layout": {
       "signOut": "Шығу",
@@ -276,6 +306,12 @@
       "ordersTotal": "Көрінетін тапсырыс",
       "slaBreached": "SLA бұзылды (белсенді)",
       "readOnly": "Тек қарау режимі",
+      "revenueSection": "Түсім (аяқталған тапсырыстар)",
+      "revenueHint": "«Дайын» күйіндегі тапсырыстардың сомасы, тапсырыс соңғы жаңартылған уақыты бойынша (аяқталу уақыты). Бұл көріністегі барлық филиалдар ескеріледі.",
+      "revenueToday": "Бүгін",
+      "revenueWeek": "Осы апта",
+      "revenueMonth": "Осы ай",
+      "revenueYear": "Осы жыл",
       "orgMetrics": "Ұйым бойынша",
       "colOrganization": "Ұйым",
       "colOrders": "Тапсырыстар",
@@ -340,7 +376,8 @@
       "materials": "Мата нормалары",
       "alerts": "Қалдықтар",
       "checkout": "Checkout",
-      "staff": "Қызметкерлер"
+      "staff": "Қызметкерлер",
+      "activity": "Әрекеттер журналы"
     },
     "layout": {
       "signOut": "Шығу",

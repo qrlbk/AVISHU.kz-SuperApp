@@ -146,6 +146,19 @@ export interface OrderEvent {
   metadata?: Record<string, unknown>
 }
 
+export interface StaffActivityLog {
+  id: string
+  actor_id: string
+  organization_id: string | null
+  action_key: string
+  target_type: string | null
+  target_id: string | null
+  payload: Record<string, unknown>
+  created_at: string
+  actor?: Pick<User, 'id' | 'full_name' | 'email' | 'role'>
+  organization?: Pick<Organization, 'id' | 'name'> | null
+}
+
 export interface OrderAssignment {
   id: string
   order_id: string

@@ -61,6 +61,35 @@
       "saved": "Saved.",
       "cleared": "Defaults cleared; routing is automatic again.",
       "error": "Could not save settings."
+    },
+    "activity": {
+      "title": "Staff activity log",
+      "subtitle": "Non-client actions across the network (orders, stock, catalog, norms, assignments). Written automatically by the database.",
+      "refresh": "Refresh",
+      "empty": "No entries yet.",
+      "colTime": "Time",
+      "colActor": "Who",
+      "colAction": "Action",
+      "colOrg": "Organization",
+      "colDetails": "Details",
+      "actions": {
+        "order_status_change": "Order status change",
+        "product_create": "Product created",
+        "product_update": "Product updated",
+        "fabric_stock_movement": "Fabric stock movement",
+        "product_stock_movement": "Garment stock movement",
+        "org_listing_create": "Assortment listing added",
+        "org_listing_update": "Assortment listing updated",
+        "sewing_norm_create": "Sewing norm created",
+        "sewing_norm_update": "Sewing norm updated",
+        "sewing_norm_delete": "Sewing norm removed",
+        "fabric_norm_create": "Fabric norm created",
+        "fabric_norm_update": "Fabric norm updated",
+        "fabric_norm_delete": "Fabric norm removed",
+        "staff_deactivated": "Staff deactivated",
+        "org_checkout_defaults": "Checkout routing defaults changed",
+        "order_assignment": "Order assigned to production"
+      }
     }
   },
   "client": {
@@ -262,7 +291,8 @@
       "catalog": "Catalog",
       "alerts": "Stock alerts",
       "staff": "Staff",
-      "checkout": "Checkout routing"
+      "checkout": "Checkout routing",
+      "activity": "Activity log"
     },
     "layout": {
       "signOut": "Sign out",
@@ -276,6 +306,12 @@
       "ordersTotal": "Orders in view",
       "slaBreached": "SLA breached (active pipeline)",
       "readOnly": "Read-only network view",
+      "revenueSection": "Revenue (completed orders)",
+      "revenueHint": "Sum of order totals with status «Ready», by when the order was last updated (completion time). All branches in this view.",
+      "revenueToday": "Today",
+      "revenueWeek": "This week",
+      "revenueMonth": "This month",
+      "revenueYear": "This year",
       "orgMetrics": "By organization",
       "colOrganization": "Organization",
       "colOrders": "Orders",
@@ -340,7 +376,8 @@
       "materials": "Fabric norms",
       "alerts": "Stock alerts",
       "checkout": "Checkout routing",
-      "staff": "Staff"
+      "staff": "Staff",
+      "activity": "Activity log"
     },
     "layout": {
       "signOut": "Sign out",

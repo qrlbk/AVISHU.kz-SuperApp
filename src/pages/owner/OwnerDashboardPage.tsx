@@ -4,7 +4,8 @@ import { Link } from 'react-router-dom'
 import { useAuthStore } from '@/app/store/auth'
 import { useOrdersStore } from '@/app/store/orders'
 import { fetchOrganizations } from '@/entities/operations/api/organizations'
-import { Card, Spinner } from '@/shared/ui'
+import { Card, MetricCard, Spinner } from '@/shared/ui'
+import { computeOwnerRevenueBuckets, formatPrice } from '@/shared/utils'
 import { isOrderActive, orderHasSlaRisk } from '@/shared/utils/orderSla'
 import type { Organization } from '@/shared/types'
 
@@ -72,6 +73,8 @@ export function OwnerDashboardPage() {
 
   const slaBreachedGlobal = useMemo(() => orders.filter(orderHasSlaRisk).length, [orders])
 
+  const revenue = useMemo(() => computeOwnerRevenueBuckets(orders), [orders])
+
   const orgRows = useMemo(() => {
     const sorted = [...orgs].sort((a, b) => a.name.localeCompare(b.name))
     return sorted.map((o) => ({
@@ -96,6 +99,37 @@ export function OwnerDashboardPage() {
         <p className="text-sm text-brand-gray mt-1">{t('owner.dashboard.subtitle')}</p>
         <p className="text-xs text-brand-gray-light mt-2">{t('owner.dashboard.readOnly')}</p>
       </div>
+
+      <section>
+        <h3 className="text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-gray-light mb-3">
+          {t('owner.dashboard.revenueSection')}
+        </h3>
+        <p className="text-xs text-brand-gray mb-4 max-w-2xl leading-relaxed">
+          {t('owner.dashboard.revenueHint')}
+        </p>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-brand-border">
+          <MetricCard
+            label={t('owner.dashboard.revenueToday')}
+            value={formatPrice(revenue.today)}
+            className="bg-brand-black"
+          />
+          <MetricCard
+            label={t('owner.dashboard.revenueWeek')}
+            value={formatPrice(revenue.week)}
+            className="bg-brand-black"
+          />
+          <MetricCard
+            label={t('owner.dashboard.revenueMonth')}
+            value={formatPrice(revenue.month)}
+            className="bg-brand-black"
+          />
+          <MetricCard
+            label={t('owner.dashboard.revenueYear')}
+            value={formatPrice(revenue.year)}
+            className="bg-brand-black"
+          />
+        </div>
+      </section>
 
       <div className="grid sm:grid-cols-3 gap-4">
         <Card padding="md">
@@ -207,6 +241,12 @@ export function OwnerDashboardPage() {
           className="inline-block text-xs font-semibold uppercase tracking-widest text-brand-gold hover:underline"
         >
           {t('owner.nav.staff')} →
+        </Link>
+        <Link
+          to="/owner/activity"
+          className="inline-block text-xs font-semibold uppercase tracking-widest text-brand-gold hover:underline"
+        >
+          {t('owner.nav.activity')} →
         </Link>
       </div>
     </div>

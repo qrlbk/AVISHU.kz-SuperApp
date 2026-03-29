@@ -45,6 +45,7 @@ export interface Database {
       loyalty_profiles: AnyTable
       loyalty_point_events: AnyTable
       order_fabric_consumption: AnyTable
+      staff_activity_log: AnyTable
       stock_alerts: {
         Row: {
           id: string

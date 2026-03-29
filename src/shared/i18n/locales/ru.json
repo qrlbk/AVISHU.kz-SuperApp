@@ -61,6 +61,35 @@
       "saved": "Сохранено.",
       "cleared": "Сброшено; снова автоматический выбор.",
       "error": "Не удалось сохранить."
+    },
+    "activity": {
+      "title": "Журнал действий сотрудников",
+      "subtitle": "Действия не-клиентов (заказы, склад, каталог, нормы, назначения). Записи создаёт база автоматически.",
+      "refresh": "Обновить",
+      "empty": "Пока нет записей.",
+      "colTime": "Время",
+      "colActor": "Кто",
+      "colAction": "Действие",
+      "colOrg": "Организация",
+      "colDetails": "Детали",
+      "actions": {
+        "order_status_change": "Смена статуса заказа",
+        "product_create": "Создан товар",
+        "product_update": "Изменён товар",
+        "fabric_stock_movement": "Движение ткани",
+        "product_stock_movement": "Движение готовой продукции",
+        "org_listing_create": "Добавлена позиция ассортимента",
+        "org_listing_update": "Обновлена позиция ассортимента",
+        "sewing_norm_create": "Создана норма пошива",
+        "sewing_norm_update": "Изменена норма пошива",
+        "sewing_norm_delete": "Удалена норма пошива",
+        "fabric_norm_create": "Создана норма ткани",
+        "fabric_norm_update": "Изменена норма ткани",
+        "fabric_norm_delete": "Удалена норма ткани",
+        "staff_deactivated": "Сотрудник деактивирован",
+        "org_checkout_defaults": "Изменены настройки маршрутизации checkout",
+        "order_assignment": "Назначение заказа в производство"
+      }
     }
   },
   "client": {
@@ -262,7 +291,8 @@
       "catalog": "Каталог",
       "alerts": "Остатки",
       "staff": "Персонал",
-      "checkout": "Маршрутизация checkout"
+      "checkout": "Маршрутизация checkout",
+      "activity": "Журнал действий"
     },
     "layout": {
       "signOut": "Выйти",
@@ -276,6 +306,12 @@
       "ordersTotal": "Заказов в выборке",
       "slaBreached": "Просрочка SLA (активные этапы)",
       "readOnly": "Только просмотр по сети",
+      "revenueSection": "Выручка (завершённые заказы)",
+      "revenueHint": "Сумма по заказам в статусе «Готов», по времени последнего обновления заказа (момент завершения). Все филиалы в выборке. Неделя — календарная, с понедельника.",
+      "revenueToday": "Сегодня",
+      "revenueWeek": "Неделя (с пн)",
+      "revenueMonth": "За месяц",
+      "revenueYear": "За год",
       "orgMetrics": "По организациям",
       "colOrganization": "Организация",
       "colOrders": "Заказы",
@@ -340,7 +376,8 @@
       "materials": "Нормы ткани",
       "alerts": "Остатки",
       "checkout": "Маршрут checkout",
-      "staff": "Сотрудники"
+      "staff": "Сотрудники",
+      "activity": "Журнал действий"
     },
     "layout": {
       "signOut": "Выйти",

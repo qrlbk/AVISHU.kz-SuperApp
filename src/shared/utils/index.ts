@@ -1,4 +1,5 @@
 export * from './productDisplay'
+export * from './ownerRevenue'
 
 import i18n from '@/shared/i18n/config'
 import { resolveIntlLocale } from '@/shared/i18n/intlLocale'
@@ -18,6 +19,16 @@ export function formatDate(date: string): string {
     month: 'short',
     year: 'numeric',
   }).format(new Date(date))
+}
+
+export function formatDateTime(iso: string): string {
+  return new Intl.DateTimeFormat(resolveIntlLocale(i18n.language), {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+  }).format(new Date(iso))
 }
 
 export function cn(...classes: (string | false | null | undefined)[]): string {

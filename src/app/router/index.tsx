@@ -30,6 +30,7 @@ import { WarehousePage } from '@/pages/warehouse/WarehousePage'
 import { WarehouseOrdersPage } from '@/pages/warehouse/WarehouseOrdersPage'
 import { StockAlertsPage } from '@/pages/operations/StockAlertsPage'
 import { CheckoutRoutingSettingsPage } from '@/pages/operations/CheckoutRoutingSettingsPage'
+import { StaffActivityLogPage } from '@/pages/operations/StaffActivityLogPage'
 
 export const router = createBrowserRouter([
   {
@@ -95,6 +96,7 @@ export const router = createBrowserRouter([
               { path: 'alerts', element: <OwnerStockAlertsPage /> },
               { path: 'staff', element: <OwnerStaffPage /> },
               { path: 'staff/invite', element: <OwnerStaffInvitePage /> },
+              { path: 'activity', element: <StaffActivityLogPage /> },
             ],
           },
         ],
@@ -113,6 +115,7 @@ export const router = createBrowserRouter([
               { path: 'staff', element: <ManagerStaffPage /> },
               { path: 'alerts', element: <StockAlertsPage /> },
               { path: 'checkout', element: <CheckoutRoutingSettingsPage /> },
+              { path: 'activity', element: <StaffActivityLogPage /> },
             ],
           },
         ],

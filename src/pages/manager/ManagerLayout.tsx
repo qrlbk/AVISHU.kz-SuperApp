@@ -13,6 +13,7 @@ const navItems = [
   { to: '/manager/alerts', labelKey: 'manager.nav.alerts', end: false },
   { to: '/manager/checkout', labelKey: 'manager.nav.checkout', end: false },
   { to: '/manager/staff', labelKey: 'manager.nav.staff', end: false },
+  { to: '/manager/activity', labelKey: 'manager.nav.activity', end: false },
 ] as const
 
 function navLinkClass(isActive: boolean, mobile?: boolean) {
